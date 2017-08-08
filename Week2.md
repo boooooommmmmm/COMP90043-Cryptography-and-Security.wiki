@@ -1,3 +1,5 @@
+# Week2
+<br/>
 ## Euclid's algorithm
 Let a, b, q, r be integers with such that a = qb + r . Then gcd(a, b) = gcd(b, r ).<br />
 gcd(33, 21)
