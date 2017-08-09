@@ -103,7 +103,7 @@ chosen text - select plaintext or ciphertext to en/decrypt
 
 * Kasiski Method
 
-* One-Time Pad -> 单次密本 -> if a truly random key as long as the message is used, the cipher will be secure called a One-Time pad -> is unbreakable since ciphertext bears no statistical relationship to the plaintext -> since for any plaintext& any ciphertextthere exists a key mapping one to other -> only use once -> problems in generation & safe distribution of key
+* One-Time Pad -> 单次密本 -> random key as long as the message is used -> if a truly random key as long as the message is used, the cipher will be secure called a One-Time pad -> is unbreakable since ciphertext bears no statistical relationship to the plaintext -> since for any plaintext& any ciphertextthere exists a key mapping one to other -> only use once -> problems in generation & safe distribution of key
 
 * transposition cipher -> 转置密码 -> rearranging the letter order -> can recognise these since have the same frequency distribution as the original text
 
